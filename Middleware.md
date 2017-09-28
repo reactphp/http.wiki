@@ -1,6 +1,6 @@
 This is a non-exhaustive list of third-party middleware for `react/http`. The list of third-party projects build on ReactPHP is available on the [Users](https://github.com/reactphp/react/wiki/Users) page of the react meta repo wiki.
 
 * [`for/http-middleware-psr15-adapter`](https://github.com/friends-of-reactphp/http-middleware-psr15-adapter) - PSR-15 middleware adapter
-* [`wyrihaximus/react-http-middleware-with-headers`](https://github.com/WyriHaximus/reactphp-http-middleware-with-headers) - Add headers to responses, for example overwrite the default `X-Powered-By`.
-* [`wyrihaximus/react-http-middleware-webroot-preload`](https://github.com/WyriHaximus/reactphp-http-middleware-webroot-preload) - Serve static files from a webroot
 * [`wyrihaximus/react-http-middleware-custom-request-body-parsers`](https://github.com/WyriHaximus/reactphp-http-middleware-custom-request-body-parsers) - Custom request body parsers middleware
+* [`wyrihaximus/react-http-middleware-webroot-preload`](https://github.com/WyriHaximus/reactphp-http-middleware-webroot-preload) - Serve static files from a webroot
+* [`wyrihaximus/react-http-middleware-with-headers`](https://github.com/WyriHaximus/reactphp-http-middleware-with-headers) - Add headers to responses, for example overwrite the default `X-Powered-By`.
