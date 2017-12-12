@@ -9,3 +9,4 @@ This is a non-exhaustive, alphabetically sorted, list of third-party middleware 
 * [`wyrihaximus/react-http-middleware-response-cache`](https://github.com/WyriHaximus/reactphp-http-middleware-response-cache) - Response caching middleware
 * [`wyrihaximus/react-http-middleware-webroot-preload`](https://github.com/WyriHaximus/reactphp-http-middleware-webroot-preload) - Serve static files from a webroot
 * [`wyrihaximus/react-http-middleware-with-headers`](https://github.com/WyriHaximus/reactphp-http-middleware-with-headers) - Add headers to responses, for example overwrite the default `X-Powered-By`.
+* [`voryx/websocketmiddleware`](https://github.com/voryx/WebSocketMiddleware) - WebSocket middleware
